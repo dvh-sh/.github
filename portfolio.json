@@ -100,11 +100,12 @@
     "location": "Los Angeles Metropolitan Area",
     "headline": "Software Architecture | Distributed Systems | Cybersecurity | Agentic AI Workflows"
   },
-  "about": "Fullstack software engineer with 4+ years of professional experience, currently balancing entrepreneurship with academics. Outside of work and school, I enjoy photography, hiking, chess, Tetris, rhythm games, and maintaining my cactus garden.",
+  "about": "I'm a software engineer and full-time college student in the Los Angeles area. I've been building software professionally for nine years: backend systems, software architecture and infrastructure, OSINT and attack-surface tooling, and six years selling commercial software I protected myself. Today I run Cerberus, a software protection platform built for AI-assisted reverse engineering. Outside of work and school, I enjoy photography, hiking, chess, Tetris, rhythm games, and maintaining my cactus garden.",
   "experience": [
     {
       "title": "Founder & Lead Engineer",
-      "company": "Cerberus (Cerberus Production Suite, cps.sh)",
+      "company": "Cerberus (cps.sh)",
+      "url": "https://cps.sh",
       "type": "Self-employed",
       "startDate": "2025-04",
       "endDate": "Present",
