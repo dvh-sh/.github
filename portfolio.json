@@ -112,11 +112,11 @@
       "location": "United States · Remote",
       "description": "Founded and lead a DRM and anti-tamper platform serving thousands of users across its tenants, with $15,000+ in revenue.",
       "bullets": [
-        "Built a per-build protection pipeline aimed at AI-assisted reverse engineering, with per-copy watermarking and runtime anti-tamper.",
+        "Built a per-build protection pipeline for Java (JVM) and native Rust applications, aimed at AI-assisted reverse engineering, with per-copy watermarking and runtime anti-tamper.",
         "Designed licensing and device trust: fuzzy device fingerprinting with per-device slots and risk scoring over payment, identity, velocity, and device signals.",
         "Run the platform's OAuth 2.1 identity provider with hardware-bound sessions, and moved client traffic onto an end-to-end encrypted Rust gRPC transport.",
-        "Shipped commerce with Stripe and crypto checkout, a credit-based reseller network, and first-party analytics on Cloudflare Workers.",
-        "Built observability and staff tooling: crash and error reports, tamper signals, uptime monitors with a status page, webhook and email alerts, a feed of AI reverse-engineering attempts, an MCP server, and LLM moderation."
+        "Shipped commerce with Stripe and crypto checkout, a credit-based reseller network, and first-party analytics on Cloudflare Workers, backed by PostgreSQL and MongoDB.",
+        "Built staff tooling: crash and tamper reports, uptime monitors with a status page, webhook and email alerts, an MCP server, and LLM moderation."
       ]
     },
     {
@@ -145,23 +145,9 @@
       "description": "Contributed to an External Attack Surface Management (EASM) platform focused on scalable OSINT and security intelligence.",
       "bullets": [
         "Engineered 20+ OSINT tools on top of a modular API framework.",
-        "Designed microservice APIs and message-driven data pipelines; improved data integrity and throughput.",
+        "Designed Java and Spring Boot microservice APIs and message-driven data pipelines; improved data integrity and throughput.",
         "Reduced ingestion latency and improved observability with structured logs and metrics.",
         "Collaborated on data modeling and storage strategies balancing cost, speed, and retention requirements."
-      ]
-    },
-    {
-      "title": "Associate",
-      "company": "MGJ INVESTMENTS LTD",
-      "type": "Part-time",
-      "startDate": "2022-08",
-      "endDate": "2023-02",
-      "location": "Naperville, Illinois · On-site",
-      "description": "Team member at a Jet's Pizza franchise with cross-functional operational responsibilities.",
-      "bullets": [
-        "Assisted with employee scheduling and large catering orders for tax-exempt organizations.",
-        "Handled daily operations including food prep, cooking, cashier duties, phones, and cleaning.",
-        "Worked effectively in a fast-paced environment while maintaining customer satisfaction."
       ]
     }
   ],
@@ -189,13 +175,6 @@
       "technologies": ["TypeScript", "Next.js", "React", "Tailwind CSS", "MDX", "Vercel"],
       "link": "https://www.elevatedphysique.club/",
       "date": "May 2026 - May 2026"
-    },
-    {
-      "title": "Evergreen Cup",
-      "shortDescription": "Tournament platform and Discord bot for Evergreen Cup, an osu! tournament with an in-person LAN finals near Seattle. One Turborepo monorepo runs osu! OAuth login, registration with automated seeding, crowdfunding, LAN room signup and an admin suite with audit logging.",
-      "technologies": ["TypeScript", "Next.js", "React", "MongoDB"],
-      "link": "https://evergreencup.org",
-      "date": "Apr 2026 - Present"
     },
     {
       "title": "Seed-to-Shelf Platform",
@@ -250,17 +229,16 @@
   ],
   "projects": [
     {
-      "title": "VANE",
+      "title": "Dokimasia",
       "featured": true,
-      "description": "AI-native, application-layer bot intelligence that detects autonomous behavior, scores entities over time, and responds automatically.",
+      "description": "Resume grader that runs in the browser. Built in a day to improve my own resume.",
       "highlights": [
-        "Designed and shipped a real-time signal ingestion pipeline using Redis Streams with in-process consumer workers.",
-        "Built a configurable rules engine with customer-defined conditions and automated enforcement actions (block, challenge, rate-limit, webhook).",
-        "Developed a feature-rich SDK (@usevane/core, @usevane/next, @usevane/cli, @usevane/mcp) for 30-second installs via CLI scaffolding.",
-        "Implemented AI-operated interfaces: dashboard copilot, MCP server for editor integration, and natural language rule authoring."
+        "Parses a PDF resume into JSON Resume in the browser and grades it against 88 rules, some weighted by peer-reviewed hiring studies.",
+        "Built an editor with a live PDF preview and JSON, Markdown and PDF export; static Next.js export on GitHub Pages."
       ],
-      "technologies": ["TypeScript", "Next.js", "MongoDB", "Redis", "Bun"],
-      "demoLink": "https://vane.moe"
+      "technologies": ["TypeScript", "Next.js", "React", "Tailwind CSS", "Bun", "Vitest"],
+      "demoLink": "https://dokimasia.cc",
+      "sourceLink": "https://github.com/dokimasia-cv/dokimasia"
     },
     {
       "title": "haruhime.moe",
@@ -313,7 +291,6 @@
   ],
   "skills": {
     "programmingLanguages": [
-      "javascript",
       "typescript",
       "java",
       "cplusplus"
@@ -322,8 +299,6 @@
       "react",
       "nextjs",
       "tailwindcss",
-      "fastify",
-      "express",
       "spring"
     ],
     "tools": [
@@ -341,15 +316,10 @@
     "cloud": [
       "mongodb",
       "postgresql",
-      "mysql",
-      "digitalocean",
-      "oracle",
       "vercel"
     ],
     "aiTools": [
-      "claude",
       "claudecode",
-      "copilot",
       "workersai"
     ]
   },
