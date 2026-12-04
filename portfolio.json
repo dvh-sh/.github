@@ -299,7 +299,7 @@
     "programmingLanguages": [
       "typescript",
       "java",
-      "cplusplus"
+      "rust"
     ],
     "frameworks": [
       "react",
