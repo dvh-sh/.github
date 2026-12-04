@@ -174,6 +174,7 @@
       "shortDescription": "Marketing + lead-gen site for an ISSA-certified coach. Programmatic SEO landing pages (personas, comparisons), MDX content layer, dark-only design system.",
       "technologies": ["TypeScript", "Next.js", "React", "Tailwind CSS", "MDX", "Vercel"],
       "link": "https://www.elevatedphysique.club/",
+      "shortResume": false,
       "date": "May 2026 - May 2026"
     },
     {
