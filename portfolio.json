@@ -225,6 +225,12 @@
       "degree": "Associate of Science - AS, Mathematics",
       "dates": "2024 - 2027",
       "expected": true
+    },
+    {
+      "school": "Mt. San Jacinto College",
+      "degree": "Associate of Science - AS, Computer Science",
+      "dates": "2024 - 2027",
+      "expected": true
     }
   ],
   "projects": [
